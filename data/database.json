@@ -1,0 +1,275 @@
+{
+  "groups": [
+    {
+      "id": "70798BF8",
+      "name": "hhshs",
+      "subject": "dsada",
+      "description": "",
+      "created_at": "2026-03-20T10:15:53.390Z"
+    },
+    {
+      "id": "8AAAF075",
+      "name": "TE PROJECT",
+      "subject": "CSS",
+      "description": "",
+      "created_at": "2026-03-20T10:16:19.446Z"
+    },
+    {
+      "id": "9E977A65",
+      "name": "SDA",
+      "subject": "DASD",
+      "description": "",
+      "created_at": "2026-03-20T10:28:39.856Z"
+    },
+    {
+      "id": "E07B04C3",
+      "name": "GROUP 1",
+      "subject": "S.E",
+      "description": "",
+      "created_at": "2026-03-20T10:28:57.674Z"
+    },
+    {
+      "id": "701F5E06",
+      "name": "SDA",
+      "subject": "DASD",
+      "description": "",
+      "created_at": "2026-03-20T10:44:58.567Z"
+    },
+    {
+      "id": "EAA25DD9",
+      "name": "SDA",
+      "subject": "DASD",
+      "description": "",
+      "created_at": "2026-03-20T11:01:23.484Z"
+    },
+    {
+      "id": "B901C54A",
+      "name": "SDA",
+      "subject": "DASD",
+      "description": "",
+      "created_at": "2026-03-20T11:17:55.737Z"
+    },
+    {
+      "id": "3569ACF0",
+      "name": "SDA",
+      "subject": "DASD",
+      "description": "",
+      "created_at": "2026-03-20T11:19:24.822Z"
+    }
+  ],
+  "members": [
+    {
+      "id": "e01bed2a-a265-4216-bcc6-1b2d0eac4cd8",
+      "group_id": "8AAAF075",
+      "name": "ANKIT HANKARE",
+      "role": "Project Lead",
+      "email": "",
+      "color_bg": "rgba(169,154,249,0.2)",
+      "color_text": "#a99af9",
+      "joined_at": "2026-03-20T10:16:25.299Z"
+    },
+    {
+      "id": "00be4daf-0a42-482c-8b48-0704f1c5f422",
+      "group_id": "8AAAF075",
+      "name": "PALLAVI CHUNLETIA",
+      "role": "Developer",
+      "email": "",
+      "color_bg": "rgba(93,212,163,0.2)",
+      "color_text": "#3dd68c",
+      "joined_at": "2026-03-20T10:16:34.395Z"
+    },
+    {
+      "id": "91264ed5-352d-4dcc-9842-39da1bc0d2de",
+      "group_id": "E07B04C3",
+      "name": "ANKIT HANKARE",
+      "role": "Project Lead",
+      "email": "",
+      "color_bg": "rgba(169,154,249,0.2)",
+      "color_text": "#a99af9",
+      "joined_at": "2026-03-20T10:29:06.903Z"
+    },
+    {
+      "id": "2962dc44-11cf-4f86-bad8-a0ebeb8c1f32",
+      "group_id": "E07B04C3",
+      "name": "PALLAVI CHUNLETIA",
+      "role": "Developer",
+      "email": "",
+      "color_bg": "rgba(93,212,163,0.2)",
+      "color_text": "#3dd68c",
+      "joined_at": "2026-03-20T10:29:15.157Z"
+    },
+    {
+      "id": "0626ab62-1ebd-4bfd-9ec9-e5db0672def3",
+      "group_id": "EAA25DD9",
+      "name": "ANKIT HANKARE",
+      "role": "Project Lead",
+      "email": "",
+      "color_bg": "rgba(169,154,249,0.2)",
+      "color_text": "#a99af9",
+      "joined_at": "2026-03-20T11:02:10.059Z"
+    },
+    {
+      "id": "0c143d45-a88c-48d2-8a68-98378a1eeb85",
+      "group_id": "EAA25DD9",
+      "name": "PALLAVI CHUNLETIA",
+      "role": "Project Lead",
+      "email": "",
+      "color_bg": "rgba(93,212,163,0.2)",
+      "color_text": "#3dd68c",
+      "joined_at": "2026-03-20T11:02:17.507Z"
+    },
+    {
+      "id": "18474a83-3916-4947-ae51-d878f5625939",
+      "group_id": "B901C54A",
+      "name": "ankit",
+      "role": "Project Lead",
+      "email": "",
+      "color_bg": "rgba(169,154,249,0.2)",
+      "color_text": "#a99af9",
+      "joined_at": "2026-03-20T11:18:02.168Z"
+    },
+    {
+      "id": "fc10a8f2-0872-4ade-8cc2-37562aa8c317",
+      "group_id": "B901C54A",
+      "name": "pallavi",
+      "role": "Project Lead",
+      "email": "",
+      "color_bg": "rgba(93,212,163,0.2)",
+      "color_text": "#3dd68c",
+      "joined_at": "2026-03-20T11:18:07.552Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "9f99df8e-e24e-45a0-8b75-410fd6e2c001",
+      "group_id": "8AAAF075",
+      "title": "IDEATIONS",
+      "assign_id": "e01bed2a-a265-4216-bcc6-1b2d0eac4cd8",
+      "assign_name": "ANKIT HANKARE",
+      "priority": "med",
+      "deadline": null,
+      "done": true,
+      "meeting_id": null,
+      "created_at": "2026-03-20T10:16:42.377Z",
+      "updated_at": "2026-03-20T10:18:05.439Z"
+    },
+    {
+      "id": "e8e032da-9e55-4090-b154-958d6aefcea9",
+      "group_id": "8AAAF075",
+      "title": "INITIALIZATION",
+      "assign_id": "00be4daf-0a42-482c-8b48-0704f1c5f422",
+      "assign_name": "PALLAVI CHUNLETIA",
+      "priority": "med",
+      "deadline": null,
+      "done": false,
+      "meeting_id": null,
+      "created_at": "2026-03-20T10:16:51.563Z",
+      "updated_at": "2026-03-20T10:17:08.742Z"
+    },
+    {
+      "id": "2d774b69-bd77-411e-9423-c077205aeb7d",
+      "group_id": "8AAAF075",
+      "title": "BACKEND DESIGN",
+      "assign_id": "00be4daf-0a42-482c-8b48-0704f1c5f422",
+      "assign_name": "PALLAVI CHUNLETIA",
+      "priority": "med",
+      "deadline": null,
+      "done": false,
+      "meeting_id": null,
+      "created_at": "2026-03-20T10:16:59.350Z"
+    },
+    {
+      "id": "e7e0f571-d000-46f1-9244-58c2f74294f4",
+      "group_id": "E07B04C3",
+      "title": "DESIGN AND DEVELOPMENT",
+      "assign_id": "2962dc44-11cf-4f86-bad8-a0ebeb8c1f32",
+      "assign_name": "PALLAVI CHUNLETIA",
+      "priority": "med",
+      "deadline": null,
+      "done": true,
+      "meeting_id": null,
+      "created_at": "2026-03-20T10:29:38.151Z",
+      "updated_at": "2026-03-20T10:29:47.014Z"
+    },
+    {
+      "id": "91f96bc2-fc44-4f5a-96ed-06e557f7ebb8",
+      "group_id": "E07B04C3",
+      "title": "BACKEND BUG FIXES",
+      "assign_id": null,
+      "assign_name": "Unassigned",
+      "priority": "med",
+      "deadline": null,
+      "done": true,
+      "meeting_id": null,
+      "created_at": "2026-03-20T10:29:45.554Z",
+      "updated_at": "2026-03-20T10:29:47.924Z"
+    },
+    {
+      "id": "158e2d15-7cf5-4555-8c36-8eca46a3ab60",
+      "group_id": "E07B04C3",
+      "title": "IDEATION",
+      "assign_id": "91264ed5-352d-4dcc-9842-39da1bc0d2de",
+      "assign_name": "ANKIT HANKARE",
+      "priority": "low",
+      "deadline": null,
+      "done": true,
+      "meeting_id": null,
+      "created_at": "2026-03-20T10:30:50.877Z",
+      "updated_at": "2026-03-20T10:30:53.485Z"
+    },
+    {
+      "id": "529dde0f-67f6-4857-9847-11ff3781ae27",
+      "group_id": "EAA25DD9",
+      "title": "DEVELOPMENT",
+      "assign_id": "0c143d45-a88c-48d2-8a68-98378a1eeb85",
+      "assign_name": "PALLAVI CHUNLETIA",
+      "priority": "med",
+      "deadline": null,
+      "done": true,
+      "meeting_id": null,
+      "created_at": "2026-03-20T11:02:26.381Z",
+      "updated_at": "2026-03-20T11:16:32.978Z"
+    },
+    {
+      "id": "6f92e402-f7ee-47ae-a0c2-811591ef4389",
+      "group_id": "EAA25DD9",
+      "title": "IDEATION",
+      "assign_id": "0626ab62-1ebd-4bfd-9ec9-e5db0672def3",
+      "assign_name": "ANKIT HANKARE",
+      "priority": "med",
+      "deadline": null,
+      "done": true,
+      "meeting_id": null,
+      "created_at": "2026-03-20T11:02:34.423Z",
+      "updated_at": "2026-03-20T11:16:33.496Z"
+    },
+    {
+      "id": "6f63e7f3-2c68-42d0-bd5b-87d3cb4d4e40",
+      "group_id": "B901C54A",
+      "title": "devellopment",
+      "assign_id": "18474a83-3916-4947-ae51-d878f5625939",
+      "assign_name": "ankit",
+      "priority": "med",
+      "deadline": null,
+      "done": true,
+      "meeting_id": null,
+      "created_at": "2026-03-20T11:18:15.314Z",
+      "updated_at": "2026-03-20T11:18:27.242Z"
+    },
+    {
+      "id": "b76b9c85-2fb4-4efa-9327-ab356d0eb682",
+      "group_id": "B901C54A",
+      "title": "design",
+      "assign_id": "fc10a8f2-0872-4ade-8cc2-37562aa8c317",
+      "assign_name": "pallavi",
+      "priority": "med",
+      "deadline": null,
+      "done": true,
+      "meeting_id": null,
+      "created_at": "2026-03-20T11:18:20.994Z",
+      "updated_at": "2026-03-20T11:18:27.855Z"
+    }
+  ],
+  "meetings": [],
+  "decisions": []
+}
